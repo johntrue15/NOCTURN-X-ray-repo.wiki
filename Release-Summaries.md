@@ -10,137 +10,139 @@ This page contains links to all weekly release summaries.
 ## AI Analysis
 
 ### Claude's Analysis
+Please analyze this week's releases data and provide a comprehensive summary.
 
-        Analyze the following release data and generate a comprehensive weekly summary. 
-        Focus on key trends, significant findings, and potential areas of interest.
-
-        Statistical Overview:
-        - Total Releases: 255
-        - Release Types: {
-  "daily_check": 7,
-  "other": 175,
+Statistical Overview:
+- Total Releases: 124
+- Types of Releases:
+{
+  "daily_check": 2,
   "monthly": 1,
-  "ct_analysis": 72
+  "morphosource": 25,
+  "ct_analysis": 72,
+  "other": 24
 }
-        - Time Distribution: {
+- Time Distribution:
+{
   "morning": 9,
   "afternoon": 32,
-  "evening": 197,
+  "evening": 66,
   "night": 17
 }
-        - Contributing Authors: {
-  "github-actions[bot]": 9,
-  "Unknown": 150,
-  "johntrue15": 96
+- Contributing Authors:
+{
+  "github-actions[bot]": 4,
+  "johntrue15": 96,
+  "Unknown": 24
 }
 
-        Key Releases to highlight:
-        
-Release Notes (2025-01-26 22:17)
-Key findings: # Daily Check Report
-Check Date: 2025-01-26 20:45:47
+Key Findings:
 
-No new records found since last check.
+CT Analysis Results:
+- CT Image Analysis #2025-01-25_01-46-36
+  Summary: Analysis for MorphoSource release: morphosource-updates-2025-01-14_23-27-15
 
-## Data Files
-Current data: data/2025-01-26_20-45-42/morphosource_data_complete.json
-Previous data: data/2...
+To analyze the 3D X-ray CT scan data from Morphosource.org, we can focus on several key aspects: structural characteristics...
+- CT Image Analysis #2025-01-25_01-45-42
+  Summary: Analysis for MorphoSource release: morphosource-updates-2025-01-16_02-09-30
 
-Release Notes (2025-01-26 22:17)
-Key findings: # Daily Check Report
-Check Date: 2025-01-26 20:40:02
+Analyzing the 3D X-ray CT scan data of a right maxillary second molar anterior tooth root reveals several structural charac...
+- CT Image Analysis #2025-01-25_01-42-28
+  Summary: Analysis for MorphoSource release: morphosource-updates-2025-01-23_16-11-56
 
-No new records found since last check.
+Analyzing the provided 3D X-ray CT scan data reveals several structural characteristics and distinctive features of the spe...
 
-## Data Files
-Current data: data/2025-01-26_20-39-58/morphosource_data_complete.json
-Previous data: data/2...
+Please provide:
+1. Executive Summary
+   - Weekly overview and key metrics
+   - Major achievements and milestones
 
-Release Notes (2025-01-26 22:17)
-Key findings: # Daily Check Report
-Check Date: 2025-01-26 20:39:28
+2. Analysis of CT Scans
+   - Notable findings and patterns
+   - Quality and completeness of data
+   - Technical insights gained
 
-No new records found since last check.
+3. Operational Metrics
+   - Release timing patterns
+   - Process efficiency indicators
+   - Team contribution analysis
 
-## Data Files
-Current data: data/2025-01-26_20-39-25/morphosource_data_complete.json
-Previous data: data/2...
+4. Issues and Recommendations
+   - Common error patterns
+   - Suggested process improvements
+   - Areas needing attention
 
-Release Notes (2025-01-26 22:17)
-Key findings: # Daily Check Report
-Check Date: 2025-01-26 20:35:45
+5. Forward Planning
+   - Data collection optimization
+   - Quality improvement opportunities
+   - Resource allocation suggestions
 
-No new records found since last check.
+Format your response in a clear, structured markdown format suitable for a scientific summary.
 
-## Previous Data
-Last check: data/2025-01-26_17-05-12...
-
-Release Notes (2025-01-26 22:17)
-Key findings: # Daily Check Report
-Check Date: 2025-01-26 20:33:38
-
-## Summary
-New records found - collection needed
-
-## Latest Record
-Record ID: 000704255
-
-## Attestations
-<!-- ATTESTATION_URLS -->...
-
-        Please analyze this data and provide:
-        1. A high-level summary of the week's activities
-        2. Notable trends or patterns in the data
-        3. Significant findings from CT analyses and daily checks
-        4. Recommendations for areas needing attention
-        5. Suggestions for process improvements based on error patterns
-        
 ### OpenAI's Analysis
+You are a scientific data analyst reviewing weekly CT scan project releases.
 
-        You are a scientific research assistant analyzing weekly release data from a CT scanning project.
-        Please analyze the following data and provide a concise but informative summary.
-
-        Weekly Statistics:
-        ```json
-        {
-  "total_releases": 255,
+Week Overview:
+```json
+{
+  "total_releases": 124,
   "release_types": {
-    "daily_check": 7,
-    "other": 175,
+    "daily_check": 2,
     "monthly": 1,
-    "ct_analysis": 72
+    "morphosource": 25,
+    "ct_analysis": 72,
+    "other": 24
   },
   "authors": {
-    "github-actions[bot]": 9,
-    "Unknown": 150,
-    "johntrue15": 96
+    "github-actions[bot]": 4,
+    "johntrue15": 96,
+    "Unknown": 24
   },
   "time_distribution": {
     "morning": 9,
     "afternoon": 32,
-    "evening": 197,
+    "evening": 66,
     "night": 17
   }
 }
-        ```
+```
 
-        Recent Notable Findings:
-        
+This Week's Highlights:
+
+Significant CT Analyses:
 - CT Image Analysis #2025-01-25_01-46-36
-  ...
+  Key Findings: Analysis for MorphoSource release: morphosource-updates-2025-01-14_23-27-15
 
+To analyze the 3D X-ray CT scan data from Morphosource.org, we can focus ...
 - CT Image Analysis #2025-01-25_01-45-42
-  ...
+  Key Findings: Analysis for MorphoSource release: morphosource-updates-2025-01-16_02-09-30
 
+Analyzing the 3D X-ray CT scan data of a right maxillary second molar ant...
 - CT Image Analysis #2025-01-25_01-42-28
-  ...
+  Key Findings: Analysis for MorphoSource release: morphosource-updates-2025-01-23_16-11-56
 
-        Please provide:
-        1. Executive summary (2-3 sentences)
-        2. Key discoveries and findings
-        3. Technical challenges encountered
-        4. Success metrics and achievements
-        5. Areas for optimization
-        
-        Format the response in markdown with appropriate headers and sections.
-        
+Analyzing the provided 3D X-ray CT scan data reveals several structural c...
+
+Please provide a detailed analysis including:
+
+1. Executive Summary (2-3 paragraphs)
+   - Key achievements
+   - Statistical highlights
+   - Major findings
+
+2. Technical Analysis
+   - CT scan quality metrics
+   - Data completeness assessment
+   - Processing efficiency
+
+3. Operational Insights
+   - Workflow patterns
+   - Resource utilization
+   - Team performance
+
+4. Recommendations
+   - Process improvements
+   - Quality enhancements
+   - Resource optimization
+
+Format the response in clear, scientific markdown suitable for stakeholder review.
