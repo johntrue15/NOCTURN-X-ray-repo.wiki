@@ -1,0 +1,9 @@
+# Release Summaries Index
+
+This page contains links to all weekly release summaries.
+
+- [2025-01-27](Releases-2025-01-27)
+- [2025-01-20](Releases-2025-01-20)
+- [2025-01-13](Releases-2025-01-13)
+- [2025-01-06](Releases-2025-01-06)
+- [2024-12-30](Releases-2024-12-30)
