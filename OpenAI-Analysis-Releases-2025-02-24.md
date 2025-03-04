@@ -6,8 +6,6 @@ Generated on: 2025-03-04 16:06 UTC
 
 **Unlocking the Secrets of the Past: This Week’s MorphoSource Data Release**
 
-*By [Your Name], Science Communicator*
-
 In the ever-evolving landscape of open science, MorphoSource stands as a beacon of accessibility and collaboration. This week’s data release further cements MorphoSource’s pivotal role in adhering to the FAIR data principles—making scientific data Findable, Accessible, Interoperable, and Reusable. By democratizing access to high-resolution X-ray CT scans, MorphoSource empowers researchers, educators, and enthusiasts alike to explore the intricate details of various specimens without the constraints of physical access.
 
 ### **A Treasure Trove of Specimens: Scientific Highlights**
