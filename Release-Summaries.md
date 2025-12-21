@@ -2,6 +2,7 @@
 
 This page contains links to all weekly release summaries.
 
+- [2025-12-15](Releases-2025-12-15)
 - [2025-12-08](Releases-2025-12-08)
 - [2025-12-01](Releases-2025-12-01)
 - [2025-11-24](Releases-2025-11-24)
