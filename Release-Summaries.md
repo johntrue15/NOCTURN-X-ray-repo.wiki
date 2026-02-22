@@ -2,6 +2,7 @@
 
 This page contains links to all weekly release summaries.
 
+- [2026-02-16](Releases-2026-02-16)
 - [2026-02-09](Releases-2026-02-09)
 - [2026-02-02](Releases-2026-02-02)
 - [2026-01-26](Releases-2026-01-26)
