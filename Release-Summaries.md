@@ -2,6 +2,10 @@
 
 This page contains links to all weekly release summaries.
 
+- [2026-10-26](Releases-2026-10-26)
+- [2026-10-19](Releases-2026-10-19)
+- [2026-10-12](Releases-2026-10-12)
+- [2026-10-05](Releases-2026-10-05)
 - [2026-09-28](Releases-2026-09-28)
 - [2026-09-21](Releases-2026-09-21)
 - [2026-09-14](Releases-2026-09-14)
